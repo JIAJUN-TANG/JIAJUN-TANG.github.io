@@ -482,10 +482,10 @@
         "en": "Nanjing University AI for HASS Initiative (first cohort)"
       },
       "period": {
-        "zh": "2024.11 – 至今",
-        "en": "Nov 2024 – Present"
+        "zh": "2024.11 – 2025",
+        "en": "Nov 2024 – 2025"
       },
-      "status": "ongoing",
+      "status": "completed",
       "description": {
         "zh": "系统开发设计、论文撰写等。",
         "en": "System design and development, paper writing."
@@ -777,6 +777,18 @@
       "content": {
         "zh": "**平台开发**\n\n- [南京大学数智文献平台](https://digitalilab.cn)\n\n- DocuManager\n\n**开放数据集**\n\n- [中美四位发言人推文数据集](https://www.scidb.cn/en/detail?dataSetId=b21b348b814b4419b8dd30b9c7b89809&version=V1)",
         "en": "**Platform Development**\n\n- [南京大学数智文献平台](https://digitalilab.cn)\n\n- DocuManager\n\n**Available Dataset**\n- [Dataset of Tweets by Chinese and US Mainstream Media before 2023](https://doi.org/10.57760/sciencedb.09845)\n\n- [Tweets Dataset of 4 Chinese and US spokespersons](https://doi.org/10.57760/sciencedb.10938)"
+      },
+      "type": "markdown"
+    },
+    {
+      "id": "c4",
+      "title": {
+        "zh": "匿名审稿",
+        "en": "Anonymous Peer Review"
+      },
+      "content": {
+        "zh": "**匿名审稿**\n\n- [Data and Information Management](https://www.sciencedirect.com/journal/data-and-information-management)\n- [Digital Humanities Quarterly](https://dhq.digitalhumanities.org/)\n- [Games for Health Journal](https://www.liebertpub.com/home/gfh)",
+        "en": "**Anonymous Peer Review**\n\n- [Data and Information Management](https://www.sciencedirect.com/journal/data-and-information-management)\n- [Digital Humanities Quarterly](https://dhq.digitalhumanities.org/)\n- [Games for Health Journal](https://www.liebertpub.com/home/gfh)"
       },
       "type": "markdown"
     }
